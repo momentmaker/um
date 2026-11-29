@@ -50,6 +50,10 @@ Obliquity
 
 **Obvious Adams: The Story of a Successful Businessman**
 
+**Beyond the Siddhis Supernatural Powers and the Sutras of Patanjali**
+
+Quantum Computing: The Vedic Fabric of the Digital Universe
+
 ## 2025
 
 The Burnout Society
