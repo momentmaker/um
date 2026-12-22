@@ -54,6 +54,8 @@ Obliquity
 
 Quantum Computing: The Vedic Fabric of the Digital Universe
 
+**Wisdom Untethered**
+
 ## 2025
 
 The Burnout Society
