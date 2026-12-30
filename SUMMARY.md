@@ -4,6 +4,7 @@
 
 * [surrender](README.md)
 * [lessons from within](self/lessons-from-within.md)
+* [training the mind](self/training-the-mind.md)
 * [virtues](self/virtues.md)
 * [dokkōdō](self/dokk-d.md)
 * [awakening](self/awakening.md)
