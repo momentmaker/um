@@ -599,3 +599,5 @@ feeling is the shakti of reason
 when the game is over, the king and the pawn end up in the same box
 
 misery shared is halved; joy shared is doubled
+
+gentle nudges that can have huge cumulative effects
